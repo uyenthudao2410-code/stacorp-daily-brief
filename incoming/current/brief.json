@@ -1,0 +1,225 @@
+{
+  "date": "02.01.2027",
+  "title": "ĐIỂM TIN CHO DOANH NGHIỆP STACORP",
+  "subtitle": "Thị trường • Dự án • Chi phí • Con người",
+  "summary_lede": "Miền Bắc mở gói cải tạo lưới điện, SCADA và camera giám sát. Miền Trung khởi công VSIP Nghệ An 3, mời lắp điện mặt trời, mua vật tư điện và thiết kế mở rộng Quốc lộ 48D.",
+  "items": [
+    {
+      "region": "MIỀN BẮC",
+      "category": "ĐIỆN • XÂY LẮP",
+      "impact": "CAO",
+      "headline": "Hải Phòng mời nâng năng lực lưới điện Hải Dương",
+      "facts": [
+        "Điện lực Hải Phòng mời xây lắp nâng năng lực vận hành lưới trung hạ áp khu vực Hải Dương.",
+        "IB2600640013; giá gói khoảng 13,407 tỷ đồng, đóng thầu ngày 07/01/2027."
+      ],
+      "note": "Gói xây lắp nhằm giảm tổn thất và cải thiện điện áp.",
+      "departments": [
+        "Kinh doanh",
+        "Đấu thầu",
+        "Kỹ thuật",
+        "Thi công"
+      ],
+      "source": "Timelines.vn (dữ liệu TBMT)",
+      "source_date": "31.12.2026",
+      "url": "https://timelines.vn/posts/35519?lang=en_us"
+    },
+    {
+      "region": "MIỀN BẮC",
+      "category": "ĐIỆN • SCADA",
+      "impact": "CAO",
+      "headline": "Bắc Ninh mời lắp thiết bị nhị thứ trạm Quang Châu",
+      "facts": [
+        "Gói số 6 cung cấp, vận chuyển, lắp đặt thiết bị nhị thứ và cấu hình điều khiển, SCADA.",
+        "IB2600626146-00; đóng thầu 10h ngày 20/01/2027."
+      ],
+      "note": "Thuộc dự án bổ sung ba ngăn 110 kV tại trạm 220 kV Quang Châu.",
+      "departments": [
+        "Kinh doanh",
+        "Đấu thầu",
+        "Kỹ thuật",
+        "Thi công"
+      ],
+      "source": "DauThau.info (dữ liệu TBMT)",
+      "source_date": "31.12.2026",
+      "url": "https://dauthau.asia/thongbao/moithau/goi-thau-so-6-cung-cap-van-chuyen-lap-dat-vttb-nhi-thu-cau-hinh-he-thong-khien-may-tinh-va-ttll-scada-1843455.html"
+    },
+    {
+      "region": "MIỀN BẮC",
+      "category": "ĐIỆN • BẢO TRÌ",
+      "impact": "TRUNG BÌNH",
+      "headline": "Hà Nội mời sửa móng cột đường dây Hòa Bình – Sơn Tây",
+      "facts": [
+        "Truyền tải điện 1 mời xử lý sạt lở và sửa bờ bao móng cột trên tuyến Hòa Bình – Sơn Tây.",
+        "IB2600651359; đóng thầu 9h30 ngày 12/01/2027; thời gian thực hiện 70 ngày."
+      ],
+      "note": "Bảo đảm dự thầu 10 triệu đồng.",
+      "departments": [
+        "Kinh doanh",
+        "Đấu thầu",
+        "Kỹ thuật",
+        "Thi công"
+      ],
+      "source": "Đấu thầu 365 (dữ liệu TBMT)",
+      "source_date": "31.12.2026",
+      "url": "https://dauthau.huesoft.vn/tenders/f7d698a9-85f8-45bb-948c-506132da672a"
+    },
+    {
+      "region": "MIỀN BẮC",
+      "category": "HẠ TẦNG • THIẾT BỊ",
+      "impact": "TRUNG BÌNH",
+      "headline": "Bắc Ninh mời nâng cấp camera giám sát Nếnh",
+      "facts": [
+        "Ban QLDA xây dựng Nếnh mời thi công và lắp thiết bị hệ thống camera giám sát ứng dụng AI.",
+        "IB2600651576-00; đóng thầu 8h30 ngày 18/01/2027."
+      ],
+      "note": "Gói hỗn hợp xây dựng và thiết bị.",
+      "departments": [
+        "Kinh doanh",
+        "Đấu thầu",
+        "Kỹ thuật",
+        "Thi công"
+      ],
+      "source": "DauThau.info (dữ liệu TBMT)",
+      "source_date": "31.12.2026",
+      "url": "https://dauthau.asia/thongbao/moithau/goi-thau-thi-cong-xay-dung-va-lap-dat-thiet-bi-cong-trinh-1844162.html"
+    },
+    {
+      "region": "MIỀN TRUNG",
+      "category": "KHU CÔNG NGHIỆP • ĐẦU TƯ",
+      "impact": "CAO",
+      "headline": "Nghệ An khởi công KCN VSIP Nghệ An 3",
+      "facts": [
+        "Ngày 1/1, dự án tại Hưng Nguyên chính thức khởi công, quy mô hơn 181 ha, vốn khoảng 1.325 tỷ đồng.",
+        "Mục tiêu vận hành quý I/2030, ưu tiên đồng bộ xử lý nước thải và PCCC."
+      ],
+      "note": "Diễn biến mới so với giai đoạn chuẩn bị khởi công.",
+      "departments": [
+        "Kinh doanh",
+        "Đấu thầu",
+        "Kỹ thuật",
+        "Thi công"
+      ],
+      "source": "Báo Điện tử Chính phủ",
+      "source_date": "01.01.2027",
+      "url": "https://baochinhphu.vn/ngay-dau-nam-moi-nghe-an-khoi-cong-hai-du-an-hon-8500-ty-dong-102270101111112972.htm"
+    },
+    {
+      "region": "MIỀN TRUNG",
+      "category": "NĂNG LƯỢNG • CƠ ĐIỆN",
+      "impact": "TRUNG BÌNH",
+      "headline": "Thủy điện Sông Tranh mời lắp điện mặt trời áp mái",
+      "facts": [
+        "Công ty Thủy điện Sông Tranh mời cung cấp thiết bị, xây dựng và lắp đặt điện mặt trời.",
+        "IB2600644136-00; đóng thầu 9h ngày 12/01/2027."
+      ],
+      "note": "Chào hàng cạnh tranh, hợp đồng trọn gói tại Đà Nẵng.",
+      "departments": [
+        "Kinh doanh",
+        "Đấu thầu",
+        "Kỹ thuật",
+        "Thi công"
+      ],
+      "source": "DauThau.info (dữ liệu TBMT)",
+      "source_date": "31.12.2026",
+      "url": "https://dauthau.asia/thongbao/moithau/cung-cap-thiet-bi-xay-dung-va-lap-dat-he-thong-dien-mat-troi-thuoc-du-an-dau-tu-xay-dung-dien-mat-troi-ap-mai-1844152.html"
+    },
+    {
+      "region": "MIỀN TRUNG",
+      "category": "ĐIỆN • VẬT TƯ",
+      "impact": "TRUNG BÌNH",
+      "headline": "Điện lực Nghệ An mời vật tư sản xuất nửa đầu năm",
+      "facts": [
+        "Điện lực Nghệ An mời mua vật tư, thiết bị phục vụ sản xuất sáu tháng đầu năm 2027.",
+        "IB2600651581-00; đóng thầu 9h ngày 19/01/2027."
+      ],
+      "note": "Đấu thầu rộng rãi, hợp đồng trọn gói.",
+      "departments": [
+        "Kinh doanh",
+        "Đấu thầu",
+        "Kỹ thuật",
+        "Thi công"
+      ],
+      "source": "DauThau.info (dữ liệu TBMT)",
+      "source_date": "31.12.2026",
+      "url": "https://dauthau.asia/thongbao/moithau/mua-sam-vat-tu-thiet-bi-cac-loai-phuc-vu-san-xuat-6-thang-dau-nam-2027-1843802.html"
+    },
+    {
+      "region": "MIỀN TRUNG",
+      "category": "GIAO THÔNG • THIẾT KẾ",
+      "impact": "TRUNG BÌNH",
+      "headline": "Nghệ An mời khảo sát thiết kế mở rộng Quốc lộ 48D",
+      "facts": [
+        "Ban QL Khu kinh tế Đông Nam mời khảo sát, lập thiết kế bản vẽ thi công và dự toán đoạn Đông Hồi – Thái Hòa.",
+        "IB2600648814; đóng thầu 7h30 ngày 20/01/2027, thực hiện 100 ngày."
+      ],
+      "note": "Tín hiệu chuẩn bị triển khai dự án, chưa phải gói xây lắp.",
+      "departments": [
+        "Kinh doanh",
+        "Đấu thầu",
+        "Kỹ thuật",
+        "Thi công"
+      ],
+      "source": "Đấu thầu 365 (dữ liệu TBMT)",
+      "source_date": "01.01.2027",
+      "url": "https://dauthau.huesoft.vn/tenders/e19d5e9c-f0da-4dd5-9444-3c4e4c41e86a"
+    }
+  ],
+  "news_themes": [
+    {
+      "label": "ĐIỆN",
+      "title": "Nâng cấp lưới và điều khiển",
+      "detail": "Hải Dương và Quang Châu mở gói xây lắp, thiết bị và SCADA."
+    },
+    {
+      "label": "BẢO TRÌ",
+      "title": "Hạ tầng đường dây và vật tư",
+      "detail": "Truyền tải điện 1 sửa móng cột; Nghệ An bổ sung vật tư."
+    },
+    {
+      "label": "CƠ ĐIỆN",
+      "title": "Điện mặt trời và giám sát",
+      "detail": "Sông Tranh mời lắp điện áp mái; Nếnh nâng cấp camera."
+    },
+    {
+      "label": "ĐẦU TƯ",
+      "title": "Khu công nghiệp và kết nối",
+      "detail": "VSIP Nghệ An 3 khởi công; Quốc lộ 48D bước vào khâu thiết kế."
+    }
+  ],
+  "regional_pulse": [
+    {
+      "region": "MIỀN BẮC",
+      "title": "Lưới điện và thiết bị",
+      "detail": "Bốn gói tại Hải Phòng, Hà Nội và Bắc Ninh."
+    },
+    {
+      "region": "MIỀN TRUNG",
+      "title": "Hạ tầng và năng lượng",
+      "detail": "Bốn tin tại Nghệ An và Đà Nẵng, gồm một dự án khởi công."
+    }
+  ],
+  "news_numbers": [
+    {
+      "value": "1.325 tỷ",
+      "label": "VSIP Nghệ An 3",
+      "context": "Tổng vốn đầu tư, xấp xỉ."
+    },
+    {
+      "value": "13,407 tỷ",
+      "label": "Lưới điện Hải Dương",
+      "context": "Giá gói thầu theo dữ liệu công khai."
+    },
+    {
+      "value": "181+ ha",
+      "label": "VSIP Nghệ An 3",
+      "context": "Quy mô khu công nghiệp."
+    },
+    {
+      "value": "70 ngày",
+      "label": "Móng cột Hòa Bình – Sơn Tây",
+      "context": "Thời gian thực hiện gói thầu."
+    }
+  ],
+  "action_today": ""
+}
